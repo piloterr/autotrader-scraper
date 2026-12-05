@@ -196,7 +196,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `seller.phone` | string |  |
 | `seller.rating` | number |  |
 | `seller.location` | string |  |
-| `subtitle` | object |  |
+| `subtitle` | null |  |
 | `description` | string |  |
 | `price_amount` | integer |  |
 | `specifications` | object |  |
