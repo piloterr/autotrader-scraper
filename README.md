@@ -15,8 +15,8 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Autotrader Ad API](#autotrader-ad-api) | `/v2/autotrader/ad` | 2 | Extract full vehicle details from an AutoTrader UK car-details URL, including price, specs, gallery, seller, and description via browser rendering. |
-| [Autotrader Search API](#autotrader-search-api) | `/v2/autotrader/search` | 2 | Search AutoTrader UK listings from a car-search URL and retrieve prices, specs, photos, seller info, and pagination via browser rendering. |
+| [Autotrader Ad API](#autotrader-ad-api) | `/v2/autotrader/ad` | 200 | Extract full vehicle details from an AutoTrader UK car-details URL, including price, specs, gallery, seller, and description via browser rendering. |
+| [Autotrader Search API](#autotrader-search-api) | `/v2/autotrader/search` | 200 | Search AutoTrader UK listings from a car-search URL and retrieve prices, specs, photos, seller info, and pagination via browser rendering. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Extract full vehicle details from an AutoTrader UK car-details URL, including price, specs, gallery, seller, and description via browser rendering.
 
-`GET | POST https://api.piloterr.com/v2/autotrader/ad` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/autotrader/ad` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -214,7 +214,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search AutoTrader UK listings from a car-search URL and retrieve prices, specs, photos, seller info, and pagination via browser rendering.
 
-`GET | POST https://api.piloterr.com/v2/autotrader/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/autotrader/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -424,7 +424,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/autotrader/ad` **2**, `/v2/autotrader/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/autotrader/ad` **200**, `/v2/autotrader/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Autotrader API return?
 
