@@ -8,15 +8,15 @@
 
 The **Piloterr Autotrader Scraper API** lets you extract public data from Autotrader as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Autotrader Ad API** — Extract full vehicle details from an AutoTrader UK car-details URL, including price, specs, gallery, seller, and description via browser rendering.
-- **Autotrader Search API** — Search AutoTrader UK listings from a car-search URL and retrieve prices, specs, photos, seller info, and pagination via browser rendering.
+- **Autotrader Ad API** — AutoTrader UK ad API: get full vehicle details from a car-details URL, with price, specifications, photo gallery, seller info and description.
+- **Autotrader Search API** — Search AutoTrader UK from a car-search URL and get vehicle listings with price, mileage, year, location, seller type, photos and pagination.
 
 Use it for listing monitoring, price benchmarks, stock sourcing or market analytics on second-hand and vehicle marketplaces.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Autotrader Ad API](#autotrader-ad-api) | `/v2/autotrader/ad` | 200 | Extract full vehicle details from an AutoTrader UK car-details URL, including price, specs, gallery, seller, and description via browser rendering. |
-| [Autotrader Search API](#autotrader-search-api) | `/v2/autotrader/search` | 200 | Search AutoTrader UK listings from a car-search URL and retrieve prices, specs, photos, seller info, and pagination via browser rendering. |
+| [Autotrader Ad API](#autotrader-ad-api) | `/v2/autotrader/ad` | 200 | AutoTrader UK ad API |
+| [Autotrader Search API](#autotrader-search-api) | `/v2/autotrader/search` | 200 | Search AutoTrader UK from a car-search URL and get vehicle listings with price, mileage, year, location, seller type, photos and pagination. |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## Autotrader Ad API
 
-Extract full vehicle details from an AutoTrader UK car-details URL, including price, specs, gallery, seller, and description via browser rendering.
+AutoTrader UK ad API: get full vehicle details from a car-details URL, with price, specifications, photo gallery, seller info and description.
 
 `GET | POST https://api.piloterr.com/v2/autotrader/ad` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -212,7 +212,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Autotrader Search API
 
-Search AutoTrader UK listings from a car-search URL and retrieve prices, specs, photos, seller info, and pagination via browser rendering.
+Search AutoTrader UK from a car-search URL and get vehicle listings with price, mileage, year, location, seller type, photos and pagination.
 
 `GET | POST https://api.piloterr.com/v2/autotrader/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -452,12 +452,12 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
+- [Autoplius Scraper API](https://github.com/piloterr/autoplius-scraper)
 - [AutoScout24 Scraper API](https://github.com/piloterr/autoscout24-scraper)
+- [Autotalli Scraper API](https://github.com/piloterr/autotalli-scraper)
+- [Autovit Scraper API](https://github.com/piloterr/autovit-scraper)
+- [Bazoš Scraper API](https://github.com/piloterr/bazos-scraper)
 - [Bland Scraper API](https://github.com/piloterr/bland-scraper)
-- [Blocket Scraper API](https://github.com/piloterr/blocket-scraper)
-- [Copart Scraper API](https://github.com/piloterr/copart-scraper)
-- [Craigslist Scraper API](https://github.com/piloterr/craigslist-scraper)
-- [DBA Scraper API](https://github.com/piloterr/dba-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
