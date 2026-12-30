@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php search.php
 
 $params = http_build_query([
-    'query' => 'https://www.autotrader.co.uk/car-search?channel=cars&postcode=W1F%208EB&price_search_type=total&sort=relevance&page=1',
+    'query' => 'https://www.autotrader.co.uk/car-search?postcode=SW1A1AA&make=Ford',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/autotrader/search?' . $params);

@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://www.autotrader.co.uk/car-search?channel=cars&postcode=W1F%208EB&price_search_type=total&sort=relevance&page=1")
+	params.Set("query", "https://www.autotrader.co.uk/car-search?postcode=SW1A1AA&make=Ford")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/autotrader/search?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

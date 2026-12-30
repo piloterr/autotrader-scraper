@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node ad.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.autotrader.co.uk/car-details/202606053030491",
+  "query": "https://www.autotrader.co.uk/car-details/202612198854439",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/autotrader/ad?${params}`, {

@@ -5,7 +5,7 @@ require "net/http"
 require "uri"
 
 uri = URI("https://api.piloterr.com/v2/autotrader/search")
-uri.query = URI.encode_www_form('query' => 'https://www.autotrader.co.uk/car-search?channel=cars&postcode=W1F%208EB&price_search_type=total&sort=relevance&page=1')
+uri.query = URI.encode_www_form('query' => 'https://www.autotrader.co.uk/car-search?postcode=SW1A1AA&make=Ford')
 
 request = Net::HTTP::Get.new(uri)
 request["x-api-key"] = ENV.fetch("PILOTERR_API_KEY")

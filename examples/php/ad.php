@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php ad.php
 
 $params = http_build_query([
-    'query' => 'https://www.autotrader.co.uk/car-details/202606053030491',
+    'query' => 'https://www.autotrader.co.uk/car-details/202612198854439',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/autotrader/ad?' . $params);

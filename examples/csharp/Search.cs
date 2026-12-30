@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "query=" + Uri.EscapeDataString("https://www.autotrader.co.uk/car-search?channel=cars&postcode=W1F%208EB&price_search_type=total&sort=relevance&page=1");
+    "query=" + Uri.EscapeDataString("https://www.autotrader.co.uk/car-search?postcode=SW1A1AA&make=Ford");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/autotrader/search?" + query);
 var body = await response.Content.ReadAsStringAsync();
